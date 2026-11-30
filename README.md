@@ -6,7 +6,7 @@
 
 <img src="assets/craft-microsoft365.svg" alt="Pixel-art dusk workshop with a graph of linked records, document tiles and a script bench, labelled CRAFT M365" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-56-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-55-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-6-0ea5e9?style=for-the-badge)](#contents)
 [![Combined stars](https://img.shields.io/badge/combined_stars-46.2k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Microsoft365?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Microsoft365/stargazers)
@@ -38,7 +38,7 @@ Microsoft 365, Exchange Online, SharePoint Online, Teams and Outlook are proprie
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">56</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">55</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">6</span></h2>categories</td>
 <td align="center"><h2><span class="ev-est">46.2k</span></h2>combined GitHub stars</td>
 <td align="center"><h2><span class="ev-est">19.6k</span></h2>combined forks</td>
@@ -149,7 +149,7 @@ The CLI for Microsoft 365 and PnP PowerShell are listed in Awesome Craft Copilot
 - [SharePoint Framework web part samples](https://github.com/pnp/sp-dev-fx-webparts) - Community samples of SharePoint Framework web parts, Teams tabs, personal apps and app pages. ![Stars](https://img.shields.io/github/stars/pnp/sp-dev-fx-webparts?style=flat-square&label=%E2%AD%90)
 - [SharePoint REST Proxy](https://github.com/koltyakov/sp-rest-proxy) - A Node.js local REST proxy, Express middleware and embedded module for talking to SharePoint APIs, including SharePoint Online and on-premises, from a developer workstation. ![Stars](https://img.shields.io/github/stars/koltyakov/sp-rest-proxy?style=flat-square&label=%E2%AD%90)
 - [SPFx Fast Serve](https://github.com/s-KaiNet/spfx-fast-serve) - A command-line tool that speeds up SharePoint Framework debug serve with Webpack HMR and a drop-in serve implementation. This snapshot last saw a push on 2025-06-11. ![Stars](https://img.shields.io/github/stars/s-KaiNet/spfx-fast-serve?style=flat-square&label=%E2%AD%90)
-- [SPFx Yeoman generator](https://github.com/pnp/generator-spfx) - A Yeoman generator that extends the official Microsoft SharePoint Framework generator, with additional project templates and community tooling. This snapshot last saw a push on 2024-10-15. ![Stars](https://img.shields.io/github/stars/pnp/generator-spfx?style=flat-square&label=%E2%AD%90)
+- [SPFx Yeoman generator](https://github.com/pnp/generator-spfx) - A Yeoman generator that extends the official Microsoft SharePoint Framework generator, with additional project templates and community tooling. This snapshot last saw a push on 2024-10-15. Stale: last push 2024-10-15, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/pnp/generator-spfx?style=flat-square&label=%E2%AD%90)
 
 ## Outlook and Office add-in tooling
 
@@ -177,7 +177,7 @@ These tools administer or report on Exchange, Entra ID and Microsoft 365 tenants
 
 Use the offensive and post-exploitation tools below only on tenants you are authorised to test.
 
-- [AADInternals](https://github.com/Gerenios/AADInternals) - A PowerShell module for administering and assessing Azure AD and Office 365, including reconnaissance and configuration functions. Authorized testing only: use it only on tenants you are authorised to test. This snapshot last saw a push on 2025-09-30. ![Stars](https://img.shields.io/github/stars/Gerenios/AADInternals?style=flat-square&label=%E2%AD%90)
+- [AADInternals](https://github.com/Gerenios/AADInternals) - A PowerShell module for administering and assessing Azure AD and Office 365, including reconnaissance and configuration functions. Authorized testing only: use it only on tenants you are authorised to test. This snapshot last saw a push on 2025-09-30. Stale: last push 2025-09-30, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/Gerenios/AADInternals?style=flat-square&label=%E2%AD%90)
 - [GraphRunner](https://github.com/dafthack/GraphRunner) - A post-exploitation toolset for interacting with the Microsoft Graph API after you already have access to a tenant. Authorized testing only: use it only on tenants you are authorised to test. This snapshot last saw a push on 2026-04-09. ![Stars](https://img.shields.io/github/stars/dafthack/GraphRunner?style=flat-square&label=%E2%AD%90)
 - [Maester](https://github.com/maester365/maester) - A test automation framework that monitors a Microsoft 365 and Entra security configuration, with tests you can run as unit tests in a CI/CD pipeline. A tenant you are authorised to assess is required. ![Stars](https://img.shields.io/github/stars/maester365/maester?style=flat-square&label=%E2%AD%90)
 - [Monkey365](https://github.com/silverhack/monkey365) - An open-source security assessment tool for Microsoft 365, Azure and Microsoft Entra ID, designed to help security teams review tenant configuration. A tenant you are authorised to assess is required. ![Stars](https://img.shields.io/github/stars/silverhack/monkey365?style=flat-square&label=%E2%AD%90)
@@ -186,7 +186,6 @@ Use the offensive and post-exploitation tools below only on tenants you are auth
 
 ## Learning and documentation
 
-- [Microsoft 365 docs](https://github.com/MicrosoftDocs/microsoft-365-docs) - The source for official Microsoft 365 product documentation published on Microsoft Learn. The licence file is CC-BY-4.0. ![Stars](https://img.shields.io/github/stars/MicrosoftDocs/microsoft-365-docs?style=flat-square&label=%E2%AD%90)
 - [Microsoft Graph docs contributions](https://github.com/microsoftgraph/microsoft-graph-docs-contrib) - The contributor repository for official Microsoft Graph API documentation, including REST reference, change notices, permissions and tutorials. The licence file is CC-BY-4.0. ![Stars](https://img.shields.io/github/stars/microsoftgraph/microsoft-graph-docs-contrib?style=flat-square&label=%E2%AD%90)
 - [Office 365 for IT Pros scripts](https://github.com/12Knocksinna/Office365itpros) - PowerShell examples used in the Office 365 for IT Pros materials and in articles on office365itpros.com and practical365.com. ![Stars](https://img.shields.io/github/stars/12Knocksinna/Office365itpros?style=flat-square&label=%E2%AD%90)
 - [Office docs PowerShell](https://github.com/MicrosoftDocs/office-docs-powershell) - The source for official PowerShell documentation for Microsoft 365, Office and related products, published on Microsoft Learn. The licence file is CC-BY-4.0. ![Stars](https://img.shields.io/github/stars/MicrosoftDocs/office-docs-powershell?style=flat-square&label=%E2%AD%90)
